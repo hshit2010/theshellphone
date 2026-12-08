@@ -16,8 +16,7 @@ Hi i am Harshit and i am a teen who loves to code i have been coding since age 1
 
 * **Why I made it:** I personally made it to tackle my fear of 3D models and stuff in autodesk360 but after this project I can say i really improved my skills.
 
-## B.O.M
-<img width="857" height="393" alt="Screenshot 2026-11-12 232709" src="https://github.com/user-attachments/assets/2c8184d9-a26b-47d6-933c-8a54a88af03e" />
+
 
 ## Pictures
 <img width="816" height="850" alt="Screenshot 2026-11-12 232429" src="https://github.com/user-attachments/assets/53c6e939-abc8-42b5-82ff-2deffb8695aa" />
